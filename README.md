@@ -1,3 +1,5 @@
+![Kawawa Shizuko (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Kawawa Shizuko (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
